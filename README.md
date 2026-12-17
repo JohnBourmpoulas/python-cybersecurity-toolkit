@@ -29,4 +29,5 @@ Use synthetic data and local test environments. These demonstrations are not int
 
 ## License
 
-MIT; replace the copyright holder placeholder before publishing.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
